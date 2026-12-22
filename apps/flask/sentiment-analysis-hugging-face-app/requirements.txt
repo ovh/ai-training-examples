@@ -1,5 +1,5 @@
 Flask==2.1.0
 
-transformers==4.24.0
+transformers==5.25.0
 
 torch==1.6.0
