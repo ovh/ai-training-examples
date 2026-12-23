@@ -136,7 +136,7 @@ types-cryptography==3.3.23
 typing-extensions==3.10.0.2
 typing-utils==0.1.0
 tzlocal==2.1
-ujson==5.5.0
+ujson==6.0.0
 urllib3==1.26.12
 uvloop==0.17.0
 wcwidth==0.2.5
